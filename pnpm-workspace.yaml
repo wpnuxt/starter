@@ -1,9 +1,7 @@
-ignoredBuiltDependencies:
-  - '@parcel/watcher'
-  - '@tailwindcss/oxide'
-  - esbuild
-  - unrs-resolver
-  - vue-demi
-
-onlyBuiltDependencies:
-  - sharp
+allowBuilds:
+  esbuild: true
+  vue-demi: true
+minimumReleaseAgeExclude:
+  - '@wpnuxt/auth@3.0.1'
+  - '@wpnuxt/blocks@3.0.1'
+  - '@wpnuxt/core@3.0.1'

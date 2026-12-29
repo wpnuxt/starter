@@ -25,6 +25,7 @@ async function waitForGraphQL() {
       if (res.ok) {
         const json = await res.json()
         if (json.data?.__typename) {
+          console.log('')
           console.log('WordPress ready!')
           return
         }
@@ -35,7 +36,7 @@ async function waitForGraphQL() {
 }
 
 const wp = startProcess('npx', [
-  '@wp-playground/cli@3.0.46', 'server',
+  '@wp-playground/cli@3.1.73', 'server',
   '--blueprint=./blueprint.json',
   '--mount=./blueprint/images:/wordpress/wp-content/uploads/blueprint'
 ])
